@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Эксперт Клуб</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 50px; width: auto;">
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                    <span style="font-family: var(--font-heading); font-size: 20px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                    <span style="font-family: var(--font-body); font-size: 10px; font-weight: 500; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px;">Натальи Денисовой</span>
+                </div>
+            </a>
+            <button class="burger"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <a href="about.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg><span>О нас</span></a>
+                <a href="services.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16.01" y2="14"></line><line x1="12" y1="14" x2="12.01" y2="14"></line><line x1="8" y1="14" x2="8.01" y2="14"></line><line x1="16" y1="18" x2="16.01" y2="18"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="8" y1="18" x2="8.01" y2="18"></line></svg><span>Услуги</span></a>
+                <a href="experts.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Эксперты</span></a>
+                <a href="reviews.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span>Отзывы</span></a>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+79174536462" class="phone" style="font-weight: 600; color: var(--gray); font-size: 14px;">+7 (917) 453-64-62</a>
+                <a href="contacts.html" class="btn btn--primary active">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero" style="padding-bottom: 0;">
+        <div class="container reveal">
+            <h1>Контакты</h1>
+            <p>Свяжитесь с нами удобным способом или оставьте заявку.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-inner">
+            <div class="contact-info reveal">
+                <h2>Давайте обсудим задачу</h2>
+                <p>Заполните форму, и мы свяжемся с вами в ближайшее время. Заявка автоматически сохранится в базе данных.</p>
+                <div class="contact-links">
+                    <a href="tel:+79174536462">+7 (917) 453-64-62</a>
+                    <a href="https://t.me/Denisova_Natalia1" target="_blank">Telegram</a>
+                    <a href="https://vk.ru/zastrahovanstr" target="_blank">ВКонтакте</a>
+                </div>
+            </div>
+            
+            <div class="contact-form-box reveal reveal-delay-1">
+                <form id="contact-form">
+                    <label>Ваше имя</label>
+                    <input type="text" name="name" placeholder="Как к вам обращаться" required>
+                    
+                    <label>Телефон или Email</label>
+                    <input type="text" name="contact" placeholder="+7 (___) ___-__-__" required>
+                    
+                    <label>Интересующая услуга</label>
+                    <select name="service" id="service-select">
+                        <option value="Бухгалтерия">Бухгалтерия</option>
+                        <option value="Юридические услуги">Юридические услуги</option>
+                        <option value="Страхование">Страхование</option>
+                        <option value="Прочее">Прочее</option>
+                        <option value="Другое / Не знаю">Другое / Не знаю</option>
+                    </select>
+
+                    <label>Комментарий (необязательно)</label>
+                    <textarea name="message" rows="3" placeholder="Кратко опишите задачу"></textarea>
+
+                    <button type="submit" class="btn btn--primary">Отправить заявку</button>
+                    <p style="font-size: 12px; color: var(--gray); margin-top: 12px; text-align: center;">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                        <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 36px; width: auto;">
+                        <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                            <span style="font-family: var(--font-heading); font-size: 16px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                            <span style="font-family: var(--font-body); font-size: 9px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;">Натальи Денисовой</span>
+                        </div>
+                    </div>
+                    <p>Комплексная поддержка бизнеса.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="about.html">О нас</a>
+                    <a href="services.html">Услуги и прайс</a>
+                    <a href="experts.html">Эксперты</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="tel:+79174536462">+7 (917) 453-64-62</a>
+                    <a href="https://t.me/Denisova_Natalia1">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Эксперт Клуб Натальи Денисовой</span>
+<span>Информация не является офертой · <a href="admin.php" style="color: var(--taup); text-decoration: none;">Панель администратора</a></span>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

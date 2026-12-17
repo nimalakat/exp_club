@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эксперт — Эксперт Клуб</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Дополнительные стили для страницы эксперта */
+        .expert-profile {
+            display: grid; 
+            grid-template-columns: 1fr 1.5fr; 
+            gap: 60px; 
+            align-items: start;
+        }
+        .expert-profile-img {
+            border-radius: var(--radius); 
+            overflow: hidden; 
+            border: 4px solid var(--white); 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            height: 450px;
+            background: var(--beige);
+        }
+        .expert-profile-img img {
+            width: 100%; height: 100%; object-fit: cover;
+        }
+        
+        /* Адаптив для этой страницы */
+        @media (max-width: 768px) {
+            .expert-profile {
+                grid-template-columns: 1fr; 
+                gap: 30px;
+            }
+            .expert-profile-img {
+                height: 350px; 
+                max-width: 350px;
+                margin: 0 auto;
+            }
+            #expert-name { font-size: 32px !important; }
+        }
+    </style>
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 50px; width: auto;">
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                    <span style="font-family: var(--font-heading); font-size: 20px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                    <span style="font-family: var(--font-body); font-size: 10px; font-weight: 500; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px;"></span>
+                </div>
+            </a>
+            <button class="burger"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <a href="about.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg><span>О нас</span></a>
+                <a href="services.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16.01" y2="14"></line><line x1="12" y1="14" x2="12.01" y2="14"></line><line x1="8" y1="14" x2="8.01" y2="14"></line><line x1="16" y1="18" x2="16.01" y2="18"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="8" y1="18" x2="8.01" y2="18"></line></svg><span>Услуги</span></a>
+                <a href="experts.html" class="active"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Эксперты</span></a>
+                <a href="reviews.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span>Отзывы</span></a>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+79174536462" class="phone" style="font-weight: 600; color: var(--gray); font-size: 14px;">+7 (917) 453-64-62</a>
+                <a href="contacts.html" class="btn btn--primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- КОНТЕНТ СТРАНИЦЫ ЭКСПЕРТА -->
+    <section class="section" style="padding-top: 140px;">
+        <div class="container">
+            <div class="expert-profile">
+                <!-- Фото -->
+                <div class="reveal">
+                    <div class="expert-profile-img" id="expert-photo-container">
+                        <!-- Сюда скрипт вставит фото или заглушку -->
+                    </div>
+                </div>
+
+                <!-- Инфо -->
+                <div class="reveal reveal-delay-1">
+                    <a href="experts.html" style="color: var(--gold); font-weight: 600; font-size: 14px; display: inline-block; margin-bottom: 20px;">← Назад ко всем экспертам</a>
+                    
+                    <h1 id="expert-name" style="font-size: 42px; margin-bottom: 10px; font-family: var(--font-heading); color: var(--gray);">Имя Фамилия</h1>
+                    <span id="expert-role" style="display: block; font-size: 16px; color: var(--sage); font-weight: 600; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 1px;">Должность</span>
+                    
+                    <h3 style="font-family: var(--font-heading); font-size: 24px; margin-bottom: 16px; color: var(--gray);">Опыт и квалификация</h3>
+                    <p id="expert-desc" style="font-size: 16px; color: var(--gray); line-height: 1.8; margin-bottom: 30px;">Описание...</p>
+                    
+                    <h3 style="font-family: var(--font-heading); font-size: 24px; margin-bottom: 16px; color: var(--gray);">Направления работы</h3>
+                    <ul id="expert-skills" class="modal-list" style="margin-bottom: 40px;">
+                        <!-- Сюда скрипт вставит список -->
+                    </ul>
+
+                    <a href="contacts.html" class="btn btn--primary" style="padding: 16px 32px; font-size: 16px;">Записаться на консультацию</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                        <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 36px; width: auto;">
+                        <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                            <span style="font-family: var(--font-heading); font-size: 16px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                            <span style="font-family: var(--font-body); font-size: 9px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;"></span>
+                        </div>
+                    </div>
+                    <p>Комплексная поддержка бизнеса.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="about.html">О нас</a>
+                    <a href="services.html">Услуги и прайс</a>
+                    <a href="experts.html">Эксперты</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="tel:+79174536462">+7 (917) 453-64-62</a>
+                    <a href="https://t.me/Denisova_Natalia1">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Эксперт Клуб</span>
+<span>Информация не является офертой · <a href="admin.php" style="color: var(--taup); text-decoration: none;">Панель администратора</a></span>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="assets/js/main.js"></script>
+
+    <!-- СКРИПТ ДЛЯ ЗАПОЛНЕНИЯ ДАННЫХ ЭКСПЕРТА -->
+    <script>
+        // База данных экспертов
+        const expertsData = {
+            natalia: {
+                name: "Наталья Денисова",
+                role: "Основатель, финансовый эксперт",
+                desc: "Более 15 лет опыта в сфере бухгалтерского учёта и страхования. Успешно руководит Эксперт Клубом, помогая предпринимателям выстраивать финансовую стратегию, оптимизировать налоги и защищать бизнес. Имеет множество успешных кейсов по выводу компаний из кризиса и подготовке к проверкам.",
+                skills: ["Стратегическое финансовое планирование", "Оптимизация налогообложения", "Подбор сложных страховых продуктов", "Антикризисное управление"],
+                photo: "assets/natalia-portrait.jpg" // Путь к реальному фото
+            },
+            ivan: {
+                name: "Иван Иванов",
+                role: "Ведущий юрист",
+                desc: "Эксперт в области гражданского, налогового и корпоративного права. Более 10 лет защищает интересы бизнеса в арбитражных судах. Специализируется на сложных сделках с недвижимостью и досудебном урегулировании корпоративных споров. Отличается внимательным подходом к деталям и высокой результативностью.",
+                skills: ["Арбитражные споры", "Налоговое право", "Сопровождение сделок M&A", "Регистрация и ликвидация бизнеса"],
+                photo: "👤" // Заглушка (эмодзи)
+            },
+            anna: {
+                name: "Анна Смирнова",
+                role: "Главный бухгалтер",
+                desc: "Специалист с 8-летним стажем ведения бухгалтерского учёта в компаниях разного масштаба. Отлично знает все тонкости работы с ООО и ИП на различных системах налогообложения. Проводит аудит, восстанавливает учёт с нуля и помогает клиентам проходить налоговые проверки без штрафов и потерь.",
+                skills: ["Ведение учёта ООО и ИП", "Восстановление бухгалтерии", "Расчет заработной платы", "Подготовка к камеральным проверкам"],
+                photo: "👤" // Заглушка (эмодзи)
+            }
+        };
+
+        // Получаем ID эксперта из URL (например, ?id=ivan)
+        const urlParams = new URLSearchParams(window.location.search);
+        const expertId = urlParams.get('id') || 'natalia'; // По умолчанию Наталья
+
+        const data = expertsData[expertId];
+
+        if (data) {
+            // Меняем заголовок вкладки браузера
+            document.title = data.name + " — Эксперт Клуб";
+
+            // Подставляем текст
+            document.getElementById('expert-name').innerText = data.name;
+            document.getElementById('expert-role').innerText = data.role;
+            document.getElementById('expert-desc').innerText = data.desc;
+
+            // Подставляем фото или заглушку
+            const photoContainer = document.getElementById('expert-photo-container');
+            if (data.photo.startsWith('assets')) {
+                photoContainer.innerHTML = `<img src="${data.photo}" alt="${data.name}">`;
+            } else {
+                photoContainer.innerHTML = `<div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: var(--taup); color: var(--white); font-size: 120px;">${data.photo}</div>`;
+            }
+
+            // Подставляем список навыков
+            const skillsContainer = document.getElementById('expert-skills');
+            skillsContainer.innerHTML = ''; 
+            data.skills.forEach(skill => {
+                const li = document.createElement('li');
+                li.innerText = skill;
+                skillsContainer.appendChild(li);
+            });
+        }
+    </script>
+</body>
+</html>

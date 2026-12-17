@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эксперт Клуб — Главная</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 50px; width: auto;">
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                    <span style="font-family: var(--font-heading); font-size: 20px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                    <span style="font-family: var(--font-body); font-size: 10px; font-weight: 500; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px;"></span>
+                </div>
+            </a>
+            <button class="burger"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <a href="about.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg><span>О нас</span></a>
+                <a href="services.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16.01" y2="14"></line><line x1="12" y1="14" x2="12.01" y2="14"></line><line x1="8" y1="14" x2="8.01" y2="14"></line><line x1="16" y1="18" x2="16.01" y2="18"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="8" y1="18" x2="8.01" y2="18"></line></svg><span>Услуги</span></a>
+                <a href="experts.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Эксперты</span></a>
+                <a href="reviews.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span>Отзывы</span></a>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+79174536462" class="phone" style="font-weight: 600; color: var(--gray); font-size: 14px;">+7 (917) 453-64-62</a>
+                <a href="contacts.html" class="btn btn--primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="reveal">
+            <h1>Профессиональная поддержка — <span class="accent">понятным языком</span></h1>
+            <p class="hero__subtitle">Помогаем разобраться в налогах, выбрать решения для бизнеса и подобрать страховую защиту. Внимательно к деталям, спокойно к сложным вопросам.</p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="services.html" class="btn btn--primary">Смотреть услуги</a>
+                <a href="contacts.html" class="btn btn--outline">Обсудить задачу</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--beige">
+        <div class="container">
+            <div class="section-title">Полезное для вашего бизнеса</div>
+            <p class="section-desc">Актуальные направления нашей работы.</p>
+            <div class="brand-posts">
+                <div class="brand-post reveal">
+                    <div>
+                        <h3><span>Бухгалтерия</span>Налоги в 2026 году</h3>
+                        <p>Главные изменения для бизнеса и ИП. Поможем подготовиться и избежать штрафов.</p>
+                    </div>
+                    <svg class="brand-post-img" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16.01" y2="14"></line><line x1="12" y1="14" x2="12.01" y2="14"></line><line x1="8" y1="14" x2="8.01" y2="14"></line><line x1="16" y1="18" x2="16.01" y2="18"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="8" y1="18" x2="8.01" y2="18"></line></svg>
+                </div>
+                <div class="brand-post reveal reveal-delay-1">
+                    <div>
+                        <h3><span>Страхование</span>Защита бизнеса и жизни</h3>
+                        <p>Как выбрать выгодное и надежное решение для защиты ваших активов.</p>
+                    </div>
+                    <svg class="brand-post-img" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                </div>
+                <div class="brand-post reveal reveal-delay-2">
+                    <div>
+                        <h3><span>Юридические услуги</span>Сделки с недвижимостью</h3>
+                        <p>Безопасное сопровождение, проверка документов и защита ваших прав.</p>
+                    </div>
+                    <svg class="brand-post-img" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1"><path d="M3 21h18"></path><path d="M9 8h6"></path><path d="M9 12h6"></path><path d="M9 16h6"></path><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"></path></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                        <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 36px; width: auto;">
+                        <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                            <span style="font-family: var(--font-heading); font-size: 16px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                            <span style="font-family: var(--font-body); font-size: 9px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;"></span>
+                        </div>
+                    </div>
+                    <p>Комплексная поддержка бизнеса.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="about.html">О нас</a>
+                    <a href="services.html">Услуги и прайс</a>
+                    <a href="experts.html">Эксперты</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="tel:+79174536462">+7 (917) 453-64-62</a>
+                    <a href="https://t.me/Denisova_Natalia1">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Эксперт Клуб</span>
+<span>Информация не является офертой · <a href="admin.php" style="color: var(--taup); text-decoration: none;">Панель администратора</a></span>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

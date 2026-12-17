@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и Прайс — Эксперт Клуб</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 50px; width: auto;">
+                <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                    <span style="font-family: var(--font-heading); font-size: 20px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                    <span style="font-family: var(--font-body); font-size: 10px; font-weight: 500; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px;"></span>
+                </div>
+            </a>
+            <button class="burger"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <a href="about.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg><span>О нас</span></a>
+                <a href="services.html" class="active"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16.01" y2="14"></line><line x1="12" y1="14" x2="12.01" y2="14"></line><line x1="8" y1="14" x2="8.01" y2="14"></line><line x1="16" y1="18" x2="16.01" y2="18"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="8" y1="18" x2="8.01" y2="18"></line></svg><span>Услуги</span></a>
+                <a href="experts.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Эксперты</span></a>
+                <a href="reviews.html"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span>Отзывы</span></a>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+79174536462" class="phone" style="font-weight: 600; color: var(--gray); font-size: 14px;">+7 (917) 453-64-62</a>
+                <a href="contacts.html" class="btn btn--primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container reveal">
+            <h1>Услуги и стоимость</h1>
+            <p>Прозрачные цены. Точная стоимость определяется после обсуждения вашей задачи.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- Бухгалтерские услуги -->
+            <div class="price-section reveal">
+                <h3 class="price-title clickable-service" data-modal="modal-accounting-detail">Бухгалтерские услуги <span style="font-size: 16px; color: var(--gold); vertical-align: middle;">↗</span></h3>
+                <table class="price-table">
+                    <tr><td>Консультация по налогам</td><td>от 1 500 ₽</td></tr>
+                    <tr><td>Сопровождение ИП (УСН/Патент)</td><td>от 5 000 ₽/мес</td></tr>
+                    <tr><td>Сопровождение ООО (УСН)</td><td>от 10 000 ₽/мес</td></tr>
+                    <tr><td>Восстановление бухгалтерского учёта</td><td>от 15 000 ₽</td></tr>
+                </table>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="contacts.html?service=Бухгалтерия" class="btn btn--outline btn-small">Оставить заявку</a>
+                    <span class="btn btn--primary btn-small clickable-service" data-modal="modal-accounting-detail" style="cursor:pointer;">Подробнее об услуге</span>
+                </div>
+            </div>
+
+            <!-- Юридические услуги -->
+            <div class="price-section reveal">
+                <h3 class="price-title clickable-service" data-modal="modal-legal-detail">Юридические услуги <span style="font-size: 16px; color: var(--gold); vertical-align: middle;">↗</span></h3>
+                <table class="price-table">
+                    <tr><td>Устная консультация (до 30 мин)</td><td>бесплатно</td></tr>
+                    <tr><td>Составление договора</td><td>от 5 000 ₽</td></tr>
+                    <tr><td>Регистрация ООО/ИП</td><td>от 8 000 ₽</td></tr>
+                    <tr><td>Сопровождение сделок с недвижимостью</td><td>от 15 000 ₽</td></tr>
+                </table>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="contacts.html?service=Юридические услуги" class="btn btn--outline btn-small">Оставить заявку</a>
+                    <span class="btn btn--primary btn-small clickable-service" data-modal="modal-legal-detail" style="cursor:pointer;">Подробнее об услуге</span>
+                </div>
+            </div>
+
+            <!-- Страхование -->
+            <div class="price-section reveal">
+                <h3 class="price-title clickable-service" data-modal="modal-insurance-detail">Страхование <span style="font-size: 16px; color: var(--gold); vertical-align: middle;">↗</span></h3>
+                <p style="color: var(--gray); margin-bottom: 16px; font-family: var(--font-body);">Стоимость рассчитывается индивидуально в зависимости от страховой компании, условий и объекта страхования.</p>
+                <ul class="modal-list" style="margin-bottom: 20px;">
+                    <li>ОСАГО и КАСКО</li>
+                    <li>Ипотечное страхование</li>
+                    <li>Страхование имущества и бизнеса</li>
+                    <li>Страхование жизни и здоровья</li>
+                </ul>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="contacts.html?service=Страхование" class="btn btn--outline btn-small">Запросить расчет</a>
+                    <span class="btn btn--primary btn-small clickable-service" data-modal="modal-insurance-detail" style="cursor:pointer;">Подробнее об услуге</span>
+                </div>
+            </div>
+
+            <!-- Прочее -->
+            <div class="price-section reveal">
+                <h3 class="price-title clickable-service" data-modal="modal-other-detail">Прочее <span style="font-size: 16px; color: var(--gold); vertical-align: middle;">↗</span></h3>
+                <p style="color: var(--gray); margin-bottom: 16px; font-family: var(--font-body);">Не нашли нужную услугу в списке? Мы готовы обсудить индивидуальные задачи.</p>
+                <ul class="modal-list" style="margin-bottom: 20px;">
+                    <li>Индивидуальные консультации</li>
+                    <li>Комплексное сопровождение «под ключ»</li>
+                    <li>Разовые поручения и проектная работа</li>
+                </ul>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="contacts.html?service=Прочее" class="btn btn--outline btn-small">Запросить расчет</a>
+                    <span class="btn btn--primary btn-small clickable-service" data-modal="modal-other-detail" style="cursor:pointer;">Подробнее об услуге</span>
+                </div>
+            </div>
+
+            <!-- Акции -->
+            <div class="promo-banner reveal" style="margin-top: 40px;">
+                <div class="promo-text">
+                    <h2 style="font-family: var(--font-heading); font-size: 32px; margin-bottom: 16px; color: white;">Акции и скидки</h2>
+                    <p style="margin-bottom: 8px; font-family: var(--font-body);">Приведи друга — получи <strong>скидку 15%</strong> на первый месяц бухгалтерского сопровождения.</p>
+                    <p style="font-family: var(--font-body);">При заказе договора на юридические услуги — <strong>сопровождение сделки в подарок</strong>.</p>
+                </div>
+                <div class="promo-badge">-15%</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- МОДАЛЬНЫЕ ОКНА С ПОДРОБНОСТЯМИ ОБ УСЛУГАХ -->
+    
+    <!-- Бухгалтерия -->
+    <div class="modal-overlay" id="modal-accounting-detail">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Бухгалтерские услуги</h2>
+            <p style="margin-bottom: 20px; color: var(--gray);">Профессиональное ведение учёта и защита от налоговых рисков.</p>
+            <ul class="modal-list">
+                <li><strong>Полное сопровождение:</strong> ведение учёта, расчёт зарплаты, сдача отчётности в срок.</li>
+                <li><strong>Восстановление учёта:</strong> наведём порядок в документах и данных за прошлые периоды.</li>
+                <li><strong>Налоговое планирование:</strong> поможем выбрать оптимальный режим и законно снизить нагрузку.</li>
+                <li><strong>Поддержка при проверках:</strong> подготовим документы и ответы для ФНС.</li>
+                <li><strong>Консультации:</strong> ответим на сложные вопросы по налогам и взносам.</li>
+            </ul>
+            <a href="contacts.html?service=Бухгалтерия" class="btn btn--primary" style="margin-top: 20px; width: 100%;">Оставить заявку</a>
+        </div>
+    </div>
+
+    <!-- Юридические услуги -->
+    <div class="modal-overlay" id="modal-legal-detail">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Юридические услуги</h2>
+            <p style="margin-bottom: 20px; color: var(--gray);">Защита бизнеса и частных интересов на всех этапах.</p>
+            <ul class="modal-list">
+                <li><strong>Договорная работа:</strong> составление, проверка и анализ контрактов любой сложности.</li>
+                <li><strong>Сделки с недвижимостью:</strong> полное сопровождение и проверка чистоты объектов.</li>
+                <li><strong>Регистрация бизнеса:</strong> оформление ООО, ИП и внесение изменений в ЕГРЮЛ.</li>
+                <li><strong>Судебная защита:</strong> представление интересов в арбитражных судах и госорганах.</li>
+                <li><strong>Налоговые споры:</strong> оспаривание решений ФНС и досудебное урегулирование.</li>
+            </ul>
+            <a href="contacts.html?service=Юридические услуги" class="btn btn--primary" style="margin-top: 20px; width: 100%;">Оставить заявку</a>
+        </div>
+    </div>
+
+    <!-- Страхование -->
+    <div class="modal-overlay" id="modal-insurance-detail">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Страхование</h2>
+            <p style="margin-bottom: 20px; color: var(--gray);">Подберём защиту, которая реально работает.</p>
+            <ul class="modal-list">
+                <li><strong>Авто:</strong> ОСАГО, КАСКО и дополнительные программы.</li>
+                <li><strong>Имущество:</strong> защита квартир, домов и коммерческих объектов.</li>
+                <li><strong>Бизнес:</strong> страхование ответственности, грузов и коммерческих рисков.</li>
+                <li><strong>Здоровье и жизнь:</strong> программы ДМС, страхование жизни и путешествий.</li>
+                <li><strong>Урегулирование убытков:</strong> поможем собрать документы и получить выплату.</li>
+            </ul>
+            <a href="contacts.html?service=Страхование" class="btn btn--primary" style="margin-top: 20px; width: 100%;">Запросить расчет</a>
+        </div>
+    </div>
+
+    <!-- Прочее -->
+    <div class="modal-overlay" id="modal-other-detail">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Прочие услуги</h2>
+            <p style="margin-bottom: 20px; color: var(--gray);">Индивидуальные решения для нестандартных задач.</p>
+            <ul class="modal-list">
+                <li><strong>Комплексное сопровождение:</strong> сочетание бухгалтерии, права и страхования.</li>
+                <li><strong>Проектная работа:</strong> разовые поручения и консалтинг по вашей ситуации.</li>
+                <li><strong>Смежные консультации:</strong> помощь в вопросах, не вошедших в основные блоки.</li>
+                <li><strong>Гибкий формат:</strong> обсудим задачу и предложим удобное решение.</li>
+            </ul>
+            <a href="contacts.html?service=Прочее" class="btn btn--primary" style="margin-top: 20px; width: 100%;">Обсудить задачу</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                        <img src="assets/logo.svg" alt="Эксперт Клуб" style="height: 36px; width: auto;">
+                        <div style="display: flex; flex-direction: column; justify-content: center; line-height: 1.1;">
+                            <span style="font-family: var(--font-heading); font-size: 16px; font-weight: 600; color: var(--gray);">Эксперт Клуб</span>
+                            <span style="font-family: var(--font-body); font-size: 9px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;"></span>
+                        </div>
+                    </div>
+                    <p>Комплексная поддержка бизнеса.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="about.html">О нас</a>
+                    <a href="services.html">Услуги и прайс</a>
+                    <a href="experts.html">Эксперты</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="tel:+79174536462">+7 (917) 453-64-62</a>
+                    <a href="https://t.me/Denisova_Natalia1">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Эксперт Клуб</span>
+<span>Информация не является офертой · <a href="admin.php" style="color: var(--taup); text-decoration: none;">Панель администратора</a></span>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
